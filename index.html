@@ -841,7 +841,7 @@
 
 <script>
 /* ===================== DADOS (editar aqui a cada atualização) ===================== */
-const ATUALIZADO = "12/11/2026";
+const ATUALIZADO = "18/11/2026";
 
 const PESSOAS = {
   "Denise":       "Secretária de Fazenda · coordenação geral",
@@ -884,7 +884,7 @@ const METAS = [
    risco:"Os requerimentos ficam parados indefinidamente."},
   {id:"C8", f:"C", t:"Concluir a análise médica dos requerimentos de invalidez", resp:["Juarez"], prazo:"2026-11-27", status:"andamento",
    entrega:"Requerimentos com parecer médico, movidos para aguardando análise do INSS",
-   oque:"Em cada requerimento, o médico responde a duas perguntas: se houve acidente de trabalho e se a aposentadoria foi integral. Como os processos são antigos e físicos, cada um será conferido antes do envio, em mutirão no PREVI com o Juarez, o Dr. Saulo e a Jociane. O PREVI classificou 78 processos: 29 de invalidez permanente integral, 30 de invalidez permanente proporcional, 14 de incapacidade permanente para o trabalho e 5 de aposentadoria judicial de pessoa com deficiência (o COMPREV indicava 77; diferença a confirmar). Concluída a análise, os requerimentos passam para aguardando análise e somam-se aos 279. O cadastro do médico foi validado em 12/11; pela estimativa da Secretaria de Fazenda, a pendência se resolve em cerca de cinco dias.",
+   oque:"Em cada requerimento, o médico responde a duas perguntas: se houve acidente de trabalho e se a aposentadoria foi integral. Como os processos são antigos e físicos, cada um será conferido antes do envio, em mutirão no PREVI com o Juarez, o Dr. Saulo e a Jociane. O PREVI classificou 78 processos: 29 de invalidez permanente integral, 30 de invalidez permanente proporcional, 14 de incapacidade permanente para o trabalho e 5 de aposentadoria judicial de pessoa com deficiência (o COMPREV indicava 77; diferença a confirmar). Concluída a análise, os requerimentos passam para aguardando análise e somam-se aos 279. O cadastro do médico foi validado em 12/11 e, em 18/11, ele já tinha acesso ao sistema, com os processos separados para as respostas.",
    porque:"Aumenta o valor a recuperar, hoje estimado em cerca de R$ 25 milhões.",
    risco:"Créditos que deixam de ser requeridos."},
   {id:"C2", f:"C", t:"Levantar os requerimentos com exigência", resp:["Juarez"], prazo:"2026-11-10", status:"concluida",
@@ -975,6 +975,7 @@ const METAS = [
 ];
 
 const AVANCOS = [
+  {d:"2026-11-18", t:"O Dr. Saulo criou a senha e já tem acesso ao COMPREV. Os processos de invalidez estão separados, e falta apenas o médico responder às perguntas em cada um.", m:["C8"]},
   {d:"2026-11-12", t:"O Dr. Saulo foi cadastrado como médico perito no COMPREV e receberá por e-mail o link para criar a senha. O Juarez segue levantando os processos para o mutirão.", m:["C7","C8"]},
   {d:"2026-11-12", t:"Invalidez: o PREVI enviou ao COMPREV o formulário de cadastro do Dr. Saulo e aguarda a validação do acesso. Os processos, antigos e físicos, serão conferidos em mutirão no PREVI (Juarez, Dr. Saulo e Jociane). O PREVI classificou 78 processos: 29 integrais, 30 proporcionais, 14 por incapacidade permanente e 5 judiciais de pessoa com deficiência. A Secretaria de Fazenda estima concluir em cinco dias após a validação.", m:["C7","C8"]},
   {d:"2026-11-12", t:"O médico indicado para avaliar os requerimentos de invalidez é o Dr. Saulo, da Prefeitura. A Denise perguntou ao Juarez se ele já foi cadastrado no COMPREV e pediu que os processos lhe sejam encaminhados para avaliação.", m:["C7","C8"]},
