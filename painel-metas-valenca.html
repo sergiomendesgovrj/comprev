@@ -703,7 +703,7 @@
             <div class="tl"><span class="d">06/11/26</span><div>Informa-se que a adesão à RJPrev não tem custo e conta com pareceres favoráveis do TCE e da PGE. Surge a sugestão de incluir os cargos eletivos no plano, sem contribuição patronal. A Secretaria de Fazenda esclarece que o COMPREV e o balancete do PREVI cabem ao instituto e alerta para lançamentos pendentes antes do encerramento do exercício, previsto para 10/12/2026.</div></div>
             <div class="tl"><span class="d">09/11/26</span><div>Reuniões com a Procuradoria e com o PREVI. Precatórios: o Município está em dia no regime especial; o despacho da Juíza Gestora será levado pessoalmente à STN. CADIN: débitos identificados (R$ 47.639,32). CRP: emergencial já protocolado no Gescon; pendências remanescentes referem-se ao CRP definitivo. COMPREV: créditos desembaraçados, mas cerca de três meses sem repasses do INSS.</div></div>
             <div class="tl"><span class="d">27/11/26</span><div>Sanadas as pendências do extrato previdenciário. O PREVI aguarda a emissão do CRP emergencial.</div></div>
-            <div class="tl"><span class="d">30/11/26</span><div>Concluída a perícia dos requerimentos de invalidez; o valor em análise no INSS passa a R$ 25.782.029,38. O PLP 299/2026 impõe teto aos pagamentos do COMPREV de 2027 a 2030.</div></div>
+            <div class="tl"><span class="d">30/11/26</span><div>Concluída a perícia dos requerimentos de invalidez; o valor em análise no INSS passa a R$ 25.782.029,38. O PLP 299/2026 impõe teto aos pagamentos do COMPREV de 2027 a 2030. Os débitos do CADIN são pagos e a baixa é solicitada ao Conselho. O pedido de CRP emergencial segue para o setor de emissão.</div></div>
           </div>
         </div></details>
 
@@ -952,7 +952,7 @@ const METAS = [
    risco:"Pagamento parcial pode não retirar o Município do CADIN."},
   {id:"D2", f:"D", t:"Pagar os débitos e pedir a baixa no CADIN", resp:["Luiz Arthur"], prazo:"2026-11-27", status:"andamento",
    entrega:"Débitos quitados, baixa solicitada ao CRF-RJ e item 1.5 comprovado no CAUC",
-   oque:"A Secretaria de Saúde abre o processo, o Prefeito autoriza e segue-se empenho, liquidação e pagamento dos R$ 47.639,32 (valor atualizado em 06/11). Depois, solicitar formalmente ao Conselho a retirada do registro e conferir o extrato do CAUC.",
+   oque:"A Secretaria de Saúde abre o processo, o Prefeito autoriza e segue-se empenho, liquidação e pagamento dos R$ 47.639,32 (valor atualizado em 06/11). Depois, solicitar formalmente ao Conselho a retirada do registro e conferir o extrato do CAUC. Em 30/11, a Secretaria de Fazenda informou que o pagamento foi realizado e que a baixa seria solicitada no mesmo dia.",
    porque:"É a pendência mais simples do CAUC e depende apenas do Município.",
    risco:"O valor muda com a atualização monetária; a baixa depende de o Conselho atualizar o registro."},
 
@@ -963,7 +963,7 @@ const METAS = [
    risco:"A emissão depende da análise do Ministério."},
   {id:"R3", f:"R", t:"Obter o CRP emergencial emitido", resp:["Juarez"], prazo:"2026-11-20", status:"andamento",
    entrega:"CRP emitido e item 4.2 comprovado no CAUC",
-   oque:"Acompanhar a análise do pedido junto aos analistas do Ministério até a emissão. Em 27/11, o Juarez informou que as pendências do extrato previdenciário (erros da DATAPREV e itens aguardando análise) foram sanadas e que esperava a emissão naquele dia. A emissão ainda não foi confirmada.",
+   oque:"Acompanhar a análise do pedido junto aos analistas do Ministério até a emissão. Em 27/11, o Juarez informou que as pendências do extrato previdenciário (erros da DATAPREV e itens aguardando análise) foram sanadas e que esperava a emissão naquele dia. Em 30/11, o Juarez informou que o CRP ainda não foi emitido: segundo o analista, o pedido já foi encaminhado ao setor responsável pela emissão.",
    porque:"Com o CRP emergencial, o item 4.2 do CAUC é regularizado por seis meses. Resolvidos também precatórios e CADIN, o Município sai do CAUC.",
    risco:"O certificado vale seis meses. Até lá, DIPR e previdência complementar precisam estar resolvidos para o CRP definitivo."},
 
@@ -985,6 +985,8 @@ const METAS = [
 ];
 
 const AVANCOS = [
+  {d:"2026-11-30", t:"CADIN: a Secretaria de Fazenda informou que os débitos com o CRF-RJ foram pagos e que a baixa será solicitada ao Conselho hoje.", m:["D2"]},
+  {d:"2026-11-30", t:"CRP: o Juarez informou que o CRP emergencial ainda não foi emitido. Segundo o analista do Ministério, o pedido já foi encaminhado ao setor responsável pela emissão.", m:["R3"]},
   {d:"2026-11-30", t:"Invalidez: o Juarez informou que as pendências foram regularizadas e os requerimentos passaram para aguardando análise do INSS. O valor a receber de todos os requerimentos aguardando análise é de R$ 25.782.029,38.", m:["C8","C3"]},
   {d:"2026-11-30", t:"PLP 299/2026: o projeto limita os pagamentos do COMPREV a R$ 3 bilhões por ano, para todo o país, de 2027 a 2030. Segundo o Sergio Aureliano, a emenda que suprimia o art. 6º não foi aprovada (resultado a confirmar). Para o Deputado André Corrêa, o recebimento retarda, mas o direito permanece. Criada meta para revisar a previsão de receitas do PREVI para 2027 e o impacto nos aportes.", m:["C3","C13"]},
   {d:"2026-11-27", t:"CRP: o Juarez informou que as pendências do extrato previdenciário (erros da DATAPREV e itens aguardando análise) foram sanadas e que esperava a emissão do CRP emergencial no mesmo dia. Emissão ainda não confirmada.", m:["R3"]},
